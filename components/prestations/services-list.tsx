@@ -97,12 +97,20 @@ export function ServicesList() {
                     {"Dur\u00e9e : " + service.duration}
                   </p>
                 </div>
-                <Link
-                  href="/reservation"
-                  className="rounded-full bg-primary px-6 py-2.5 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
-                >
-                  {"R\u00e9server"}
-                </Link>
+                <div className="flex flex-wrap gap-2">
+                  <Link
+                    href={`/paiement?service=${encodeURIComponent(service.title)}`}
+                    className="rounded-full border border-primary bg-background px-6 py-2.5 text-sm font-medium text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+                  >
+                    {"Payer"}
+                  </Link>
+                  <Link
+                    href="/reservation"
+                    className="rounded-full bg-primary px-6 py-2.5 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+                  >
+                    {"R\u00e9server"}
+                  </Link>
+                </div>
               </div>
             </motion.div>
           ))}
