@@ -30,3 +30,8 @@ files.forEach((file) => {
     console.log("✅ Vidéo optimisée :", file);
   });
 });
+
+
+// ffmpeg -i "C:\Users\Dhenne TSANGA\Documents\Workspaces\Business WEB\FREE HAIR\public\videos\bg.mp4" -vcodec libx264 -preset veryfast -crf 26 -vf "scale=854:-1" -acodec aac "C:\Users\Dhenne TSANGA\Documents\Workspaces\Business WEB\FREE HAIR\public\videos\bg-mobile.mp4"
+
+// ffmpeg -i "C:\Users\Dhenne TSANGA\Documents\Workspaces\Business WEB\Laurna\Originale\onglerie-website-creation\public\videos\12.mp4" -vcodec libx264 -preset veryfast -crf 26 -vf "scale=854:-1" -acodec aac "C:\Users\Dhenne TSANGA\Documents\Workspaces\Business WEB\Laurna\Originale\onglerie-website-creation\public\videos\12-mobile.mp4"
